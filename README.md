@@ -42,11 +42,6 @@ I work across data reporting, digital analytics, application projects, and AI-as
 - Reviewed website traffic and search performance metrics, including sessions, visitors, and clicks.
 - Assisted with technical SEO checks, including soft 404 identification.
 
-### Senior Video Editor / AI Video Editor — Patronus Marketing
-*June 2025 – Present*
-
-- Create and edit video content using conventional editing workflows and AI-assisted video tools.
-- Hands-on experience exploring Higgsfield for AI video creation.
 
 ### Sports Analyst — HUDL
 *November 2024 – March 2025*
@@ -54,10 +49,6 @@ I work across data reporting, digital analytics, application projects, and AI-as
 - Reviewed basketball footage and sports activity data.
 - Focused on careful video review, activity identification, and consistent data annotation.
 
-### E-commerce Listings — Raj Ventures
-*September 2025 – Present*
-
-- Work with product listings and catalog updates across marketplaces, including Amazon and Meesho.
 
 ### Human-Activity Data Annotation & Quality Review
 - Experience reviewing human-activity videos for robotics-training data workflows.
